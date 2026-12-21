@@ -1,0 +1,1 @@
+{"client_id": "https://cdn.jsdelivr.net/gh/craigew/cimd-probe@main/client.json", "client_name": "audit-probe", "redirect_uris": ["http://127.0.0.1:18765/cb"], "grant_types": ["authorization_code", "refresh_token"], "token_endpoint_auth_method": "none"}
